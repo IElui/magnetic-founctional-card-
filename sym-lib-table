@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Slotcard_Template")(type "KiCad")(uri "${KIPRJMOD}/Library/Slotcard_Template.kicad_sym")(options "")(descr ""))
+)
